@@ -1,16 +1,18 @@
-## Hi there 👋
+```console
+$ whoami
+felix1472y
 
-<!--
-**felix1472y/felix1472y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat ~/about.txt
+Taiwanese, studying Japanese in Tokyo since 2026.
+Open source contributor — cross-platform tooling on Apple Silicon.
+Changes should work on Windows and macOS. Both sides, always.
 
-Here are some ideas to get you started:
+$ ls ~/projects
+jimaku-learn/      Netflix Japanese subtitle learner (Chrome extension)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ uname -a
+Darwin arm64 · C#/.NET · Java · Go · JavaScript
+
+$ echo $STATUS
+learning Japanese, shipping small tools, drinking coffee
+```
